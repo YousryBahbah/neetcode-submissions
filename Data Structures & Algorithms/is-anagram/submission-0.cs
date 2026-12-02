@@ -1,5 +1,7 @@
     public class Solution {
         public bool IsAnagram(string s, string t) {
+            //time complexity is O(m+n)
+            //space complexity is O(m+n) but because it only 26 charaters it is O(1)
 if (s.Length != t.Length) return false;
 
     Dictionary<char, int> sMap = new Dictionary<char,   int>();
