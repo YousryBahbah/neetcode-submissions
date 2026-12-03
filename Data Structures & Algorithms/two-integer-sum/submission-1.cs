@@ -11,7 +11,7 @@ public class Solution {
     for (int i = 0; i < nums.Length; i++) {
         int partner = target - nums[i];
 
-        // for the duplicates cases
+        // for the duplicates cases (don't use the same index twice)
         if(map.TryGetValue(partner , out int j) && i != j) 
         {
             return [i ,j];
