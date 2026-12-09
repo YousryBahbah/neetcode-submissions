@@ -12,7 +12,7 @@ public class Solution {
             map[num] = 1;
         }
 }
-    var result =  map.OrderByDescending(x =>            x.Value).Take(k).Select(y => y.Key).ToArray();
+    var result =  map.OrderByDescending(x => x.Value).Take(k).Select(y => y.Key).ToArray();
     return result;
     }
 }
