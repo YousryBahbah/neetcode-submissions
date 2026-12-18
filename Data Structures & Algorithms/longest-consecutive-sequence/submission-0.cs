@@ -1,5 +1,7 @@
 public class Solution {
     public int LongestConsecutive(int[] nums) {
+        //My Initial Sol Code 
+        
         HashSet<int> Hash = new HashSet<int>(nums);
         int Consecutive = 0;
         int longest = 0;
