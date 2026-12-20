@@ -1,6 +1,6 @@
 public class Solution {
     public bool IsValid(string s) {
-        //My optimal Code (Using a Hashmap)
+        //optimal Code (Using a Hashmap)
         
     if (s.Length % 2 != 0) return false;
 
